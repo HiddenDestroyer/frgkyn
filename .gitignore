@@ -1,0 +1,29 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.lighthouseci/
+
+# Docs build output
+site/
+.cache/
+
+# Editors and OS
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local planning notes
+/plan/
